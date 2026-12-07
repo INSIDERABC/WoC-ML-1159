@@ -1,0 +1,14 @@
+# Ignore a specific file
+.env
+secrets.json
+
+# Ignore an entire folder (end with a slash)
+node_modules/
+dist/
+
+# Ignore all files with a specific extension
+*.log
+*.tmp
+
+# Exception: Do not ignore a specific file even if it matches a rule above
+!important.log
